@@ -30,3 +30,7 @@ login it also signs and notarizes it; without them the image is for local testin
 Forks should set `TEAM_ID` to their own team.
 
 DockClean is not on the Mac App Store: sandboxed apps cannot quit other apps.
+
+## License
+
+[MIT](LICENSE)
